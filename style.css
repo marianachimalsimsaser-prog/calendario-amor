@@ -82,6 +82,14 @@ footer{
     font-style:italic;
     font-size:1.1rem;
 }
+p{
+    text-align:center;
+    margin-top:30px;
+    color:#b53b46;
+    font-style:italic;
+    font-size:1.1rem;
+}
+
 
 /* MODAL */
 
