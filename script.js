@@ -11,9 +11,9 @@ const CLAVE_DIAS_ABIERTOS = "calendarioAdvientoDiasAbiertos";
 
 const contenidoDias = {
   1: {
-    titulo: "Día 01 💗",
+    titulo: "Día 01 ✨",
     imagen: "imgdia1.jpg",
-    mensaje: "Mi amor, hoy comienza este pequeño calendario que preparé para ti. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo mucho 💌 "
+    mensaje: "Mi amor, hoy comienza este pequeño calendario de adviento que preparé para ti con mucho amor. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo mucho 💌 "
   },
   2: {
     titulo: "Día 02💗",
@@ -102,7 +102,7 @@ const contenidoDias = {
   19: {
     titulo: "Día 19 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Aquí hay algo muy especial, Hoy es tu día.🎁"
+    mensaje: "Te tengo algo muy especial.Hoy es tu día.🎁"
   },
   20: {
     titulo: "Día 20 💗",
@@ -125,9 +125,9 @@ const contenidoDias = {
     mensaje: "Sólo falta uno, espero te hayan gustado.✨"
   },
   24: {
-    titulo: "Día 24 💗",
+    titulo: "Día 24 🎄",
     imagen: "imagenespecial.jpg",
-    mensaje: "Es el último del calendario, lo bueno siempre tarda... Te amo 💗 "
+    mensaje: "Es vispera de Navidad, el último día del calendario, lo bueno siempre tarda... Te amo 💝 "
   }
 };
 
