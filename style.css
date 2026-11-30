@@ -19,10 +19,10 @@ body{
 }
 
 h1{
+     font-size:100px;
     text-align:center;
     color:#274c46;
     margin-bottom:15px;
-    font-size:80px;
     font-family:'Great Vibes', cursive;
   font-weight:600;
   
