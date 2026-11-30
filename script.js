@@ -13,121 +13,121 @@ const contenidoDias = {
   1: {
     titulo: "Día 01 💗",
     imagen: "imgdia1.jpg",
-    mensaje: "Escribe aquí el mensaje del día 1."
+    mensaje: "Mi amor, hoy comienza este pequeño calendario que preparé para ti. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo mucho 💌 "
   },
   2: {
     titulo: "Día 02💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Aún no es el día, espera un poco más."
+    mensaje: "Aún no es el día, espera un poco más.✨"
   },
   3: {
     titulo: "Día 03 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Tampoco es este día aún... no hagas trampa."
+    mensaje: "Tampoco es este día aún... no hagas trampa.✨"
   },
   4: {
     titulo: "Día 04 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Yo también quiero que veas todos los recuerditos, pero no desesperes.."
+    mensaje: "Yo también quiero que veas todos los recuerditos, pero no desesperes..✨"
   },
   5: {
     titulo: "Día 05 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Ya casi puedes abirlo."
+    mensaje: "Ya casi puedes abirlo.✨"
   },
   6: {
     titulo: "Día 06 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Este regalito te está esperando a ti también."
+    mensaje: "Este regalito te está esperando a ti también.✨"
   },
   7: {
     titulo: "Día 07 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Mañana podrás ver esto"
+    mensaje: "Mañana podrás ver esto.✨"
   },
   8: {
     titulo: "Día 08 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Aún no carga pero pronto lo podrás ver"
+    mensaje: "Aún no carga pero pronto lo podrás ver.✨"
   },
   9: {
     titulo: "Día 09 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Tampoco puedes abrir este, pero ya quiero que sea el día"
+    mensaje: "Tampoco puedes abrir este, pero ya quiero que sea el día.✨"
   },
   10: {
     titulo: "Día 10 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Sólo espera a que llegue este día"
+    mensaje: "Sólo espera a que llegue este día.✨"
   },
   11: {
     titulo: "Día 11 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Se paciente"
+    mensaje: "Se paciente.✨"
   },
   12: {
     titulo: "Día 12 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Pronto podrás ves ésto"
+    mensaje: "Pronto podrás ves ésto.✨"
   },
   13: {
     titulo: "Día 13 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Ya avanzamos mucho pero este aún no puedes verlo"
+    mensaje: "Ya avanzamos mucho pero este aún no puedes verlo.✨"
   },
   14: {
     titulo: "Día 14 💗",
-    mensaje: "Estas muy cerca de ver esto"
+    mensaje: "Estas muy cerca de ver esto.✨"
   },
   15: {
     titulo: "Día 15 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Ya casi, ya casi, yo también quiero que ya hayas visto todos"
+    mensaje: "Ya casi, ya casi, yo también quiero que ya hayas visto todos.✨"
   },
   16: {
     titulo: "Día 16 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "No puedes verlo por el momento :c"
+    mensaje: "No puedes verlo por el momento :c ✨"
   },
   17: {
     titulo: "Día 17 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Vaya que eres curioso, pero aún no es momento"
+    mensaje: "Vaya que eres curioso, pero aún no es momento.✨"
   },
   18: {
     titulo: "Día 18 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Espera un poco... un poquito más...."
+    mensaje: "Espera un poco... un poquito más....✨"
   },
   19: {
     titulo: "Día 19 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Aquí hay algo muy especial, espera a tu día"
+    mensaje: "Aquí hay algo muy especial, Hoy es tu día.🎁"
   },
   20: {
     titulo: "Día 20 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Falta muy poco para Navidad"
+    mensaje: "Falta muy poco para Navidad.✨"
   },
   21: {
     titulo: "Día 21 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Este mensaje también te espera a ti..."
+    mensaje: "Este mensaje también te espera a ti...✨"
   },
   22: {
     titulo: "Día 22 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Muy cerca de la navidad y de este mensaje también."
+    mensaje: "Muy cerca de la navidad y de este mensaje también.✨"
   },
   23: {
     titulo: "Día 23 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Sólo falta uno, espero te hayan gustado"
+    mensaje: "Sólo falta uno, espero te hayan gustado.✨"
   },
   24: {
     titulo: "Día 24 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Es el último del calendario, lo bueno siempre tarda... te amo 💗 "
+    mensaje: "Es el último del calendario, lo bueno siempre tarda... Te amo 💗 "
   }
 };
 
