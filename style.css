@@ -165,13 +165,4 @@ footer{
 
 }
 
-.dia.abierto{
-    opacity:0.72;
-    box-shadow:inset 0 0 0 2px rgba(39,76,70,0.35);
-}
 
-.dia.abierto span::after{
-    content:" ✓";
-    font-size:1.3rem;
-    vertical-align:middle;
-}
