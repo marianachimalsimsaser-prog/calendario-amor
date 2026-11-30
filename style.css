@@ -6,8 +6,8 @@
 
 body{
     background:#f3f0ea;
-    font-family: Georgia, serif;
     min-height:100vh;
+     font-family: Georgia, serif;
 }
 ;
 
@@ -21,11 +21,22 @@ body{
 h1{
     text-align:center;
     color:#274c46;
-    margin-bottom:30px;
-    font-size:2rem;
+    margin-bottom:15px;
+    font-size:3rem;
     font-family:'Great Vibes', cursive;
+  font-weight:600;
+  
 }
 
+h2{
+    text-align:center;
+    color:#274c46;
+    margin-bottom:30px;
+    font-size:2rem;
+  font-family:'Lora', serif;
+    
+  
+}
 .calendario{
     display:grid;
     grid-template-columns:repeat(3,1fr);
@@ -79,17 +90,18 @@ h1{
 
 footer{
     text-align:center;
-    margin-top:30px;
+    margin-top:15px;
     color:#b53b46;
     font-style:italic;
     font-size:1.1rem;
 }
 p{
     text-align:center;
-    margin-top:30px;
-    color:#b53b46;
+    margin-top:10px;
+    color:#274c46;
     font-style:italic;
     font-size:1.1rem;
+  
 }
 
 
@@ -174,5 +186,3 @@ p{
     }
 
 }
-
-
