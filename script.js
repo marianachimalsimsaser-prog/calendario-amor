@@ -13,7 +13,7 @@ const contenidoDias = {
   1: {
     titulo: "Día 01 ✨",
     imagen: "imgdia1.jpg",
-    mensaje: "Mi amor, hoy comienza este pequeño calendario de adviento que preparé para ti con mucho amor. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo mucho 💌 "
+    mensaje: "Mi amor, hoy comienza este pequeño calendario de adviento que preparé para ti con mucho amor. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo Mucho 💌 "
   },
   2: {
     titulo: "Día 02💗",
