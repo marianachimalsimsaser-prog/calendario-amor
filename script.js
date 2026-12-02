@@ -13,12 +13,11 @@ const contenidoDias = {
   1: {
     titulo: "Día 01 ✨",
     imagen: "imgdia1.jpg",
-    mensaje: "Mi amor, hoy comienza este pequeño calendario de adviento que preparé para ti con mucho amor. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo Mucho 💌 "
+    mensaje: "Mi amor, hoy comienza este pequeño calendario de adviento que preparé para ti con mucho amor. Está lleno de detalles o mensajes. Quiero que descubras cada sorpresa y recuerdes lo importante que eres para mí. Te Amo mucho 💌 "
   },
   2: {
     titulo: "Día 02💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Aún no es el día, espera un poco más.✨"
+    mensaje: "<strong>En esta cartita 💌</strong> <br>Quiero decirte algo que admiro de ti.<br> Hoy quiero detenerme a decirte cuánto admiro tu esfuerzo, tu constancia y lo trabajador que eres. A veces no lo digo en voz alta, pero sé que mucho de lo que haces también es para consentirme, darme lo que me gusta o cumplir mis antojos. Me llena el corazón ver cómo luchas por salir adelante y, sobre todo, cómo compartes conmigo el fruto de tu trabajo.<br>Gracias por consentirme siempre y hacerme parte de tu esfuerzo. <br>Te amo muchísimo❤️.<br>"
   },
   3: {
     titulo: "Día 03 💗",
@@ -171,8 +170,13 @@ dias.forEach((dia, index) => {
     };
 
     tituloCarta.textContent = contenido.titulo;
-    imagenCarta.src = contenido.imagen;
-    mensaje.textContent = contenido.mensaje;
+    if (contenido.imagen) {
+  imagenCarta.src = contenido.imagen;
+  imagenCarta.style.display = "block";
+} else {
+  imagenCarta.style.display = "none";
+}
+    mensaje.innerHTML = contenido.mensaje;
 
     modal.style.display = "flex";
 
