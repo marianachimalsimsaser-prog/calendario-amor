@@ -20,9 +20,9 @@ const contenidoDias = {
     mensaje: "<strong>En esta cartita 💌</strong> <br>Quiero decirte algo que admiro de ti.<br> Hoy quiero detenerme a decirte cuánto admiro tu esfuerzo, tu constancia y lo trabajador que eres. A veces no lo digo en voz alta, pero sé que mucho de lo que haces también es para consentirme, darme lo que me gusta o cumplir mis antojos. Me llena el corazón ver cómo luchas por salir adelante y, sobre todo, cómo compartes conmigo el fruto de tu trabajo.<br>Gracias por consentirme siempre y hacerme parte de tu esfuerzo. <br>Te amo muchísimo❤️.<br>"
   },
   3: {
-    titulo: "Día 03 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Tampoco es este día aún... no hagas trampa.✨"
+   titulo: "Día 04 ❄️",
+    imagen: "imgdia3.jpg",
+    mensaje: "<strong>Cualquier momento es bueno para pasarlo contigo...</strong><br>El recuerdo que más tengo presente de éste día es el sentimiento de felicidad que tenía de compartit contigo todo, desde que fuimos a cenar hasta que llegamos a la placita y nos tomamos fotos, no importa que estuviéramos haciendo o en Dónde, siempre era un buen momento para tomarnos una foto.<br><br>Ah y tambien que nos quedamos varados, ya no quiso funcionar el carro y unas personas ayudaron a empujarlo hahaha<br>Te extraño, ya quiero verte de nuevo✨<br>"
   },
   4: {
     titulo: "Día 04 💗",
