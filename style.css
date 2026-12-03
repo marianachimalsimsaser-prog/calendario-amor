@@ -155,12 +155,15 @@ p{
     margin-bottom:20px;
 }
 
-#imagenCarta{
-    width:100%;
-    border-radius:15px;
-    margin-bottom:20px;
-    max-height:350px;
-    object-fit:cover;
+#imagenCarta {
+    display: block;
+    max-width: 100%;
+    max-height: 210px;
+    width: auto;
+    height: auto;
+    margin: 0 auto 14px auto;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 #mensaje{
