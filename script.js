@@ -26,8 +26,9 @@ const contenidoDias = {
   },
   4: {
     titulo: "Día 04 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Yo también quiero que veas todos los recuerditos, pero no desesperes..✨"
+    imagen: "imagdia4.jpg",
+    enlace: "https://open.spotify.com/intl-es/track/1nULBrlzWatdcjA2ZctIMv?si=_9j3tukwTIyqWBE59DwIGg&utm_source=whatsapp&nd=1&dlsi=c0abf1116cf04ef2",
+    mensaje: "<strong>Un pedacito de mi sentir en una cación para ti❤️</strong> <br>Hay muchas canciones que al escucharlas no puedo no pensar en ti, y esta es una de ellas...✨"
   },
   5: {
     titulo: "Día 05 💗",
