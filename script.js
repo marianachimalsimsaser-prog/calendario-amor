@@ -5,6 +5,7 @@ const cerrar = document.getElementById("cerrar");
 
 const tituloCarta = document.getElementById("tituloCarta");
 const imagenCarta = document.getElementById("imagenCarta");
+let enlaceActual = "";
 const mensaje = document.getElementById("mensaje");
 
 const CLAVE_DIAS_ABIERTOS = "calendarioAdvientoDiasAbiertos";
@@ -17,18 +18,19 @@ const contenidoDias = {
   },
   2: {
     titulo: "Día 02💗",
-    mensaje: "<strong>En esta cartita 💌</strong> <br>Quiero decirte algo que admiro de ti.<br> Hoy quiero detenerme a decirte cuánto admiro tu esfuerzo, tu constancia y lo trabajador que eres. A veces no lo digo en voz alta, pero sé que mucho de lo que haces también es para consentirme, darme lo que me gusta o cumplir mis antojos. Me llena el corazón ver cómo luchas por salir adelante y, sobre todo, cómo compartes conmigo el fruto de tu trabajo.<br>Gracias por consentirme siempre y hacerme parte de tu esfuerzo. <br>Te amo muchísimo❤️.<br>"
+    imagen: "imagenespecial.jpg",
+    mensaje: "<strong>En esta cartita</strong> <br>Quiero decirte algo que admiro de ti.<br> Admiro mucho de ti que eres un hombre muy trabajador, eres muy dedicado, y no te lo digo siempre pero sé que en parte lo haces para dame lo que me gusta,o quiero o si tengo algun antojo. Admito mucho tu dedicación para trabajar y salir adelante y valoro que el fruto de ese trabajo lo compartas conmigo . <br>Gracias por siempre consentirme y compartir el fruto de tu trabajo conmigo. Te Amo mucho✨<br>"
   },
   3: {
-   titulo: "Día 03 ❄️",
-    imagen: "imagdia3.jpg",
+    titulo: "Día 03 ❄️",
+    imagen: "imgdia3.jpg",
     mensaje: "<strong>Cualquier momento es bueno para pasarlo contigo...</strong><br>El recuerdo que más tengo presente de éste día es el sentimiento de felicidad que tenía de compartit contigo todo, desde que fuimos a cenar hasta que llegamos a la placita y nos tomamos fotos, no importa que estuviéramos haciendo o en Dónde, siempre era un buen momento para tomarnos una foto.<br><br>Ah y tambien que nos quedamos varados, ya no quiso funcionar el carro y unas personas ayudaron a empujarlo hahaha<br>Te extraño, ya quiero verte de nuevo✨<br>"
   },
   4: {
     titulo: "Día 04 💗",
     imagen: "imagdia4.jpg",
     enlace: "https://open.spotify.com/intl-es/track/1nULBrlzWatdcjA2ZctIMv?si=_9j3tukwTIyqWBE59DwIGg&utm_source=whatsapp&nd=1&dlsi=c0abf1116cf04ef2",
-    mensaje: "<strong>Un pedacito de mi sentir en una cación para ti❤️</strong> <br>Hay muchas canciones que al escucharlas no puedo no pensar en ti, y esta es una de ellas...✨ Da click aquí: https://open.spotify.com/intl-es/track/1nULBrlzWatdcjA2ZctIMv?si=_9j3tukwTIyqWBE59DwIGg&utm_source=whatsapp&nd=1&dlsi=c0abf1116cf04ef2"
+    mensaje: "<strong>Un pedacito de mi sentir en una cación para ti❤️</strong> <br>Hay muchas canciones que al escucharlas no puedo no pensar en ti, y esta es una de ellas...✨. <br> Da click en la imagen"
   },
   5: {
     titulo: "Día 05 💗",
@@ -170,12 +172,22 @@ dias.forEach((dia, index) => {
       mensaje: "Próximamente tendrás una sorpresa aquí 💖"
     };
 
+   imagenCarta.addEventListener("click", () => {
+  if (enlaceActual) {
+    window.open(enlaceActual, "_blank", "noopener,noreferrer");
+  }
+});
+
     tituloCarta.textContent = contenido.titulo;
+    imagenCarta.src = contenido.imagen;
     if (contenido.imagen) {
   imagenCarta.src = contenido.imagen;
   imagenCarta.style.display = "block";
+  enlaceActual = contenido.enlace || "";
+  imagenCarta.style.cursor = contenido.enlace ? "pointer" : "default";
 } else {
   imagenCarta.style.display = "none";
+  enlaceActual = "";
 }
     mensaje.innerHTML = contenido.mensaje;
 
