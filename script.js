@@ -5,6 +5,7 @@ const cerrar = document.getElementById("cerrar");
 
 const tituloCarta = document.getElementById("tituloCarta");
 const imagenCarta = document.getElementById("imagenCarta");
+const videoCarta = document.getElementById("videoCarta");
 let enlaceActual = "";
 const mensaje = document.getElementById("mensaje");
 
@@ -19,12 +20,12 @@ const contenidoDias = {
   2: {
     titulo: "Día 02💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "<strong>En esta cartita</strong> <br>Quiero decirte algo que admiro de ti.<br> Admiro mucho de ti que eres un hombre muy trabajador, eres muy dedicado, y no te lo digo siempre pero sé que en parte lo haces para dame lo que me gusta,o quiero o si tengo algun antojo. Admito mucho tu dedicación para trabajar y salir adelante y valoro que el fruto de ese trabajo lo compartas conmigo . <br>Gracias por siempre consentirme y compartir el fruto de tu trabajo conmigo. Te Amo mucho✨<br>"
+    mensaje: "<strong>En esta cartita</strong> <br>Quiero decirte algo que admiro de ti.<br> Admiro mucho de ti que eres un hombre muy trabajador, eres muy dedicado, y no te lo digo siempre pero sé que en parte lo haces para darme lo que me gusta o quiero, o si tengo algún antojo. Admiro mucho tu dedicación para trabajar y salir adelante y valoro que el fruto de ese trabajo lo compartas conmigo. <br>Gracias por siempre consentirme y compartir el fruto de tu trabajo conmigo. Te Amo mucho✨<br>"
   },
   3: {
     titulo: "Día 03 ❄️",
     imagen: "imgdia3.jpg",
-    mensaje: "<strong>Cualquier momento es bueno para pasarlo contigo...</strong><br>El recuerdo que más tengo presente de éste día es el sentimiento de felicidad que tenía de compartit contigo todo, desde que fuimos a cenar hasta que llegamos a la placita y nos tomamos fotos, no importa que estuviéramos haciendo o en Dónde, siempre era un buen momento para tomarnos una foto.<br><br>Ah y tambien que nos quedamos varados, ya no quiso funcionar el carro y unas personas ayudaron a empujarlo hahaha<br>Te extraño, ya quiero verte de nuevo✨<br>"
+    mensaje: "<strong>Cualquier momento es bueno para pasarlo contigo...</strong><br>El recuerdo que más tengo presente de este día es el sentimiento de felicidad que tenía de compartir contigo todo, desde que fuimos a cenar hasta que llegamos a la placita y nos tomamos fotos, no importa que estuviéramos haciendo o en dónde, siempre era un buen momento para tomarnos una foto.<br><br>Ah y también que nos quedamos varados, ya no quiso funcionar el carro y unas personas ayudaron a empujarlo hahaha<br>Te extraño, ya quiero verte de nuevo✨<br>"
   },
   4: {
     titulo: "Día 04 💗",
@@ -34,13 +35,13 @@ const contenidoDias = {
   },
   5: {
     titulo: "Día 05 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Ya casi puedes abirlo.✨"
+    video: "videodia5.mp4",
+    mensaje: "<strong>Esto es un recordatorio de que...</strong><br>Eres el mejor novio. Me encantas.✨"
   },
   6: {
     titulo: "Día 06 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Este regalito te está esperando a ti también.✨"
+    imagen: "imagdia6.jpg",
+    mensaje: "Recuerdo bien este día... y si no mal recuerdo fue también la primera vez que bailamos juntos. Y lo haremos hasat siempre mi amor.❤️"
   },
   7: {
     titulo: "Día 07 💗",
@@ -65,12 +66,12 @@ const contenidoDias = {
   11: {
     titulo: "Día 11 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Se paciente.✨"
+    mensaje: "Sé paciente.✨"
   },
   12: {
     titulo: "Día 12 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Pronto podrás ves ésto.✨"
+    mensaje: "Pronto podrás ver esto.✨"
   },
   13: {
     titulo: "Día 13 💗",
@@ -79,7 +80,7 @@ const contenidoDias = {
   },
   14: {
     titulo: "Día 14 💗",
-    mensaje: "Estas muy cerca de ver esto.✨"
+    mensaje: "Estás muy cerca de ver esto.✨"
   },
   15: {
     titulo: "Día 15 💗",
@@ -104,7 +105,7 @@ const contenidoDias = {
   19: {
     titulo: "Día 19 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Te tengo algo muy especial.Hoy es tu día.🎁"
+    mensaje: "Te tengo algo muy especial. Hoy es tu día.🎁"
   },
   20: {
     titulo: "Día 20 💗",
@@ -119,7 +120,7 @@ const contenidoDias = {
   22: {
     titulo: "Día 22 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Muy cerca de la navidad y de este mensaje también.✨"
+    mensaje: "Muy cerca de la Navidad y de este mensaje también.✨"
   },
   23: {
     titulo: "Día 23 💗",
@@ -129,7 +130,7 @@ const contenidoDias = {
   24: {
     titulo: "Día 24 🎄",
     imagen: "imagenespecial.jpg",
-    mensaje: "Es vispera de Navidad, el último día del calendario, lo bueno siempre tarda... Te amo 💝 "
+    mensaje: "Es víspera de Navidad, el último día del calendario, lo bueno siempre tarda... Te amo 💝 "
   }
 };
 
@@ -162,6 +163,12 @@ function marcarDiasAbiertos() {
 
 marcarDiasAbiertos();
 
+imagenCarta.addEventListener("click", () => {
+  if (enlaceActual) {
+    window.open(enlaceActual, "_blank", "noopener,noreferrer");
+  }
+});
+
 dias.forEach((dia, index) => {
   dia.addEventListener("click", () => {
     const numero = index + 1;
@@ -172,24 +179,28 @@ dias.forEach((dia, index) => {
       mensaje: "Próximamente tendrás una sorpresa aquí 💖"
     };
 
-   imagenCarta.addEventListener("click", () => {
-  if (enlaceActual) {
-    window.open(enlaceActual, "_blank", "noopener,noreferrer");
-  }
-});
-
     tituloCarta.textContent = contenido.titulo;
-    imagenCarta.src = contenido.imagen;
+
     if (contenido.imagen) {
-  imagenCarta.src = contenido.imagen;
-  imagenCarta.style.display = "block";
-  enlaceActual = contenido.enlace || "";
-  imagenCarta.style.cursor = contenido.enlace ? "pointer" : "default";
-} else {
-  imagenCarta.style.display = "none";
-  enlaceActual = "";
-}
+      imagenCarta.src = contenido.imagen;
+      imagenCarta.style.display = "block";
+      enlaceActual = contenido.enlace || "";
+      imagenCarta.style.cursor = contenido.enlace ? "pointer" : "default";
+    } else {
+      imagenCarta.style.display = "none";
+      enlaceActual = "";
+    }
+
     mensaje.innerHTML = contenido.mensaje;
+
+    if (contenido.video) {
+      videoCarta.src = contenido.video;
+      videoCarta.style.display = "block";
+    } else {
+      videoCarta.pause();
+      videoCarta.removeAttribute("src");
+      videoCarta.style.display = "none";
+    }
 
     modal.style.display = "flex";
 
@@ -198,12 +209,17 @@ dias.forEach((dia, index) => {
   });
 });
 
-cerrar.addEventListener("click", () => {
+function cerrarModal() {
   modal.style.display = "none";
-});
+  if (videoCarta) {
+    videoCarta.pause();
+  }
+}
+
+cerrar.addEventListener("click", cerrarModal);
 
 modal.addEventListener("click", (e) => {
   if (e.target === modal) {
-    modal.style.display = "none";
+    cerrarModal();
   }
 });
