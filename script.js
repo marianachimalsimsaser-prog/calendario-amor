@@ -30,8 +30,8 @@ const contenidoDias = {
   4: {
     titulo: "Día 04 💗",
     imagen: "imagdia4.jpg",
-    enlace: "https://open.spotify.com/track/2VhJ4nrPorAbySEgO4V0BS?si=b0jQs4TGR2iWoHDRe-YPfA&utm_source=copy-link",
-    mensaje: "<strong>Un pedacito de mi sentir en una canción para ti❤️</strong> <br>Hay muchas canciones que al escucharlas no puedo no pensar en ti, y esta es una de ellas...✨. <br> Da click en la imagen"
+    enlace: "https://open.spotify.com/track/2VhJ4nrPorAbySEgO4V0BS?si=j127tdWBQbe-KGk4X2Bmkw&utm_source=copy-link",
+    mensaje: "<strong>Un pedacito de mi sentir en una canción para ti❤️</strong> <br>Hay muchas canciones que al escucharlas no puedo no pensar en ti, y esta es una de ellas...✨. <br><strong>Soñé- Zoe</strong> <br>- Da click en la imagen"
   },
   5: {
     titulo: "Día 05 💗",
