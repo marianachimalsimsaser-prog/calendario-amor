@@ -24,7 +24,7 @@ const contenidoDias = {
   },
   3: {
     titulo: "Día 03 ❄️",
-    imagen: "imgdia3.jpg",
+    imagen: "imagdia3.jpg",
     mensaje: "<strong>Cualquier momento es bueno para pasarlo contigo...</strong><br>El recuerdo que más tengo presente de este día es el sentimiento de felicidad que tenía de compartir contigo todo, desde que fuimos a cenar hasta que llegamos a la placita y nos tomamos fotos, no importa que estuviéramos haciendo o en dónde, siempre era un buen momento para tomarnos una foto.<br><br>Ah y también que nos quedamos varados, ya no quiso funcionar el carro y unas personas ayudaron a empujarlo hahaha<br>Te extraño, ya quiero verte de nuevo✨<br>"
   },
   4: {
@@ -41,7 +41,7 @@ const contenidoDias = {
   6: {
     titulo: "Día 06 💗",
     imagen: "imagdia6.jpg",
-    mensaje: "Recuerdo bien este día... y si no mal recuerdo fue también la primera vez que bailamos juntos. Y lo haremos hasat siempre mi amor.❤️"
+    mensaje: "Recuerdo bien este día... y si no mal recuerdo fue también la primera vez que bailamos juntos. Y lo haremos hasta siempre mi amor.❤️"
   },
   7: {
     titulo: "Día 07 💗",
