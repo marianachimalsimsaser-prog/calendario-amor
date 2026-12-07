@@ -45,8 +45,8 @@ const contenidoDias = {
   },
   7: {
     titulo: "Día 07 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Mañana podrás ver esto.✨"
+    imagen: "imagdia7.jpg",
+    mensaje: "<strong>Un momento para recordar</strong><br>Si pudiera volver a un momento contigo, elegiría… la madrugada del 16 de Septiembre del 2023 cuando nos dimos nuestro primer beso, por que tenía ya tiempo que sentía mucho por ti y no soy de las personas que no dicen lo que piensan y sienten así que fue muy bonito cuando nos besamos por primera vez, solo confirme lo que ya sabía… que me encantas…. Te amo❤️✨"
   },
   8: {
     titulo: "Día 08 💗",
