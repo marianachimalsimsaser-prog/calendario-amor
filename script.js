@@ -50,7 +50,7 @@ const contenidoDias = {
   },
  8: {
     titulo: "Día 08 💗",
-    imagen: "imagenespecial.jpg",
+    imagen: "imagdia8.jpg",
     enlace: "https://open.spotify.com/track/3b1IQflSLrgzYQPGFzI9cl?si=8Q2dgBgXQuiokToOTtsbNw&utm_source=copy-link",
     mensaje: "<strong>Es por ti✨</strong> <br> Esta canción definitivamente es de mi para ti."
   },
