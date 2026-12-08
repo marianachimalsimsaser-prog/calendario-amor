@@ -48,10 +48,11 @@ const contenidoDias = {
     imagen: "imagdia7.jpg",
     mensaje: "<strong>Un momento para recordar</strong><br>Si pudiera volver a un momento contigo, elegiría… la madrugada del 16 de Septiembre del 2023 cuando nos dimos nuestro primer beso, por que tenía ya tiempo que sentía mucho por ti y no soy de las personas que no dicen lo que piensan y sienten así que fue muy bonito cuando nos besamos por primera vez, solo confirme lo que ya sabía… que me encantas…. Te amo❤️✨"
   },
-  8: {
+ 8: {
     titulo: "Día 08 💗",
     imagen: "imagenespecial.jpg",
-    mensaje: "Aún no carga pero pronto lo podrás ver.✨"
+    enlace: "https://open.spotify.com/track/3b1IQflSLrgzYQPGFzI9cl?si=8Q2dgBgXQuiokToOTtsbNw&utm_source=copy-link",
+    mensaje: "<strong>Es por ti✨</strong> <br> Esta canción definitivamente es de mi para ti."
   },
   9: {
     titulo: "Día 09 💗",
