@@ -54,10 +54,10 @@ const contenidoDias = {
     enlace: "https://open.spotify.com/track/3b1IQflSLrgzYQPGFzI9cl?si=8Q2dgBgXQuiokToOTtsbNw&utm_source=copy-link",
     mensaje: "<strong>Es por ti✨</strong> <br> Esta canción definitivamente es de mi para ti."
   },
-  9: {
+9: {
     titulo: "Día 09 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Tampoco puedes abrir este, pero ya quiero que sea el día.✨"
+    video: "videodia9.mp4",
+    mensaje: "<strong>Te acuerdas de éste día?👀</strong><br>Uno de nuestros tantos recuerdos bailando.✨"
   },
   10: {
     titulo: "Día 10 💗",
