@@ -61,8 +61,8 @@ const contenidoDias = {
   },
   10: {
     titulo: "Día 10 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Sólo espera a que llegue este día.✨"
+    imagen: "imagdia10.jpg",
+    mensaje: "Este día casi nos dabamos nuestro primer besito😘✨"
   },
   11: {
     titulo: "Día 11 💗",
