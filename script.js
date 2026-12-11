@@ -64,10 +64,10 @@ const contenidoDias = {
     imagen: "imagdia10.jpg",
     mensaje: "Este día casi nos dabamos nuestro primer besito😘✨"
   },
-  11: {
+   11: {
     titulo: "Día 11 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Sé paciente.✨"
+    video: "videodia11.mp4",
+    mensaje: "Mi amor, ésta fue la primera vez que salimos después de mucho tiempo (21/05/2021), y apartir de ese día no dejamos de vernos.Nunca me hubiera imaginado que 5 años después estaríamos juntos y que seríamos muy felices, con refrigerador y estufa ya HAHAHAHA Te amo muchísimo✨"
   },
   12: {
     titulo: "Día 12 💗",
