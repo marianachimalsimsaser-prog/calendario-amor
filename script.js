@@ -72,6 +72,7 @@ const contenidoDias = {
  12: {
     titulo: "Día 12 💗",
     imagen: "imagdia13.jpg",
+   enlace: "https://open.spotify.com/intl-es/track/6p3yxt0uJJshAS3CT0znQg?si=7b3b5413fa5d485f",
     mensaje: "Esta canción tengo tiempo que al escucharla me recuerda a ti. Te amo muchísimo.✨"
   },
   13: {
