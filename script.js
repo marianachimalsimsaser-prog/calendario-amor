@@ -77,7 +77,7 @@ const contenidoDias = {
   13: {
     titulo: "Día 13 💗",
     video: "videodia14.mp4",
-    mensaje: "Mi amor gracias por siempre seguirme en lo que quiero hacer aun que a veces no te quieras, eres el mejor. Me encanta hacer todo contigo ✨"
+    mensaje: "Mi amor gracias por siempre seguirme en lo que quiero hacer aunque a veces no quieras, eres el mejor. Me encanta hacer todo contigo ✨"
   },
   14: {
     titulo: "Día 14 💗",
