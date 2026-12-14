@@ -69,19 +69,20 @@ const contenidoDias = {
     video: "videodia11.mp4",
     mensaje: "Mi amor, ésta fue la primera vez que salimos después de mucho tiempo (21/05/2021), y apartir de ese día no dejamos de vernos.Nunca me hubiera imaginado que 5 años después estaríamos juntos y que seríamos muy felices, con refrigerador y estufa ya HAHAHAHA Te amo muchísimo✨"
   },
-  12: {
+ 12: {
     titulo: "Día 12 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Pronto podrás ver esto.✨"
+    imagen: "imagdia13.jpg",
+    mensaje: "Esta canción tengo tiempo que al escucharla me recuerda a ti. Te amo muchísimo.✨"
   },
   13: {
     titulo: "Día 13 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Ya avanzamos mucho pero este aún no puedes verlo.✨"
+    video: "videodia14.mp4",
+    mensaje: "Mi amor gracias por siempre seguirme en lo que quiero hacer aun que a veces no te quieras, eres el mejor. Me encanta hacer todo contigo ✨"
   },
   14: {
     titulo: "Día 14 💗",
-    mensaje: "Estás muy cerca de ver esto.✨"
+    imagen: "imagdia12.jpg",
+    mensaje: "Mi amor, desde siempre haz sido mi lugar, gracias por acompañarme todo este tiempo, espero vivir mucho años, y todos esos vivirlos feliz contigo.✨"
   },
   15: {
     titulo: "Día 15 💗",
