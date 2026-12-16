@@ -87,13 +87,14 @@ const contenidoDias = {
   },
   15: {
     titulo: "Día 15 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Ya casi, ya casi, yo también quiero que ya hayas visto todos.✨"
+    imagen: "imagdia15.jpg",
+    enlace:"https://www.youtube.com/watch?v=QT7PzW70Nhs&list=RDQT7PzW70Nhs&start_radio=1",
+    mensaje: "Esta es una canción de una de mis bandas favoritas, y como <strong>tu eres mi persona favorita ésta canción es para ti. Te amo mucho.✨</strong><br>Da click en la imagen"
   },
   16: {
     titulo: "Día 16 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "No puedes verlo por el momento :c ✨"
+    imagen: "imagdia16.jpg",
+    mensaje: "Me encanta pasar mi tiempo contigo... No importa si solo nos vemos, si vamos a comprar algo, si cenamos o comemos juntos, si te acompaño o me acompañas a algún lugar... mi lugar favorito eres tú✨."
   },
   17: {
     titulo: "Día 17 💗",
