@@ -98,8 +98,8 @@ const contenidoDias = {
   },
   17: {
     titulo: "Día 17 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Vaya que eres curioso, pero aún no es momento.✨"
+    imagen: "imagdia17.jpg",
+    mensaje: "Amor, ya casi es Navidad, y ya quiero que estemos juntos en vacaciones más tiempo. Pd:Hoy cuando yo te diga la frase: "Es que te caigo bien" si me respondes: "Es que es verdad", te daré algo que tengo para ti✨"
   },
   18: {
     titulo: "Día 18 💗",
