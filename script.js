@@ -103,13 +103,13 @@ const contenidoDias = {
   },
   18: {
     titulo: "Día 18 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Espera un poco... un poquito más....✨"
+    imagen: "imagdia18.jpg",
+    mensaje: "Mi amor, cada día que hago para este calendario me recuerda a todas las vivencias y cosas que he pasado contigo, y todos los recuerdos me hacen muy feliz, Te Amo Muchísimo✨"
   },
   19: {
     titulo: "Día 19 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Te tengo algo muy especial. Hoy es tu día.🎁"
+    imagen: "imagdia19.jpg",
+    mensaje: "Mi Amor, hoy celebro tu vida, y soy muy feliz por que la compartas conmigo, te deseo que se cumpla todo lo que tu corazón anhela. Te amo Mucho. <br>Pd:Tal vez te encuentres con algo al bajar🎁"
   },
   20: {
     titulo: "Día 20 💗",
