@@ -113,13 +113,13 @@ const contenidoDias = {
   },
   20: {
     titulo: "Día 20 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Falta muy poco para Navidad.✨"
+    imagen: "imagdia20.jpg",
+    mensaje: "Amor desde que te conocí, sabía que eras lo mejor que me había pasado, no se exacatamente la hora en la que nos tomamos esta foto pero tiene ya mas de 12 años, y es poco para el tiempo que quiero estar contigo, no veo mi vida sin ti.✨"
   },
   21: {
     titulo: "Día 21 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Este mensaje también te espera a ti...✨"
+    video: "videodia21.mp4",
+    mensaje: "Pensaba que las cosas que se hacían por amor era de locos, y nunca antes pedia nada por que sentía que no lo merecía, ahora tu me haces sentir que lo merezco y tengo todo contigo, <br> Me encanta reírme contigo,... <br>Me encanta dormir contigo... <br>Me encanta hacerlo contigo... <br>Me encanta bailar contigo...<br>Me encanta vivir mi vida y compartirla contigo✨"
   },
   22: {
     titulo: "Día 22 💗",
