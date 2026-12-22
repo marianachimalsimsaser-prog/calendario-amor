@@ -123,8 +123,9 @@ const contenidoDias = {
   },
   22: {
     titulo: "Día 22 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Muy cerca de la Navidad y de este mensaje también.✨"
+    imagen: "videodia22.jpg",
+    enlace:"https://www.youtube.com/watch?v=1qNOR6lMnKc&list=RD1qNOR6lMnKc&start_radio=1",
+    mensaje: "Esta canción la deje al final por que es MUY especial. <br>Esta canción desde mucho antes de que supieras que estaba enamorada de ti la escuchaba y pensaba en nosotros y éste es un buen momento para enviartela.✨"
   },
   23: {
     titulo: "Día 23 💗",
