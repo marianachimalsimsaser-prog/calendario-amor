@@ -129,13 +129,13 @@ const contenidoDias = {
   },
   23: {
     titulo: "Día 23 💗",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Sólo falta uno, espero te hayan gustado.✨"
+    imagen: "imagdia23.jpg",
+    mensaje: "No podía faltar una de mis fotos favoritas. Y ese día también es de mis favoritos, recuerdo que bailamos solos, y fue la primera vez que dormimos juntos❤️. Obvio que quería lanzarme a ti ese día y besarte... pero todo siempre llega a su momento, y llegó nuestro momento y estamos juntos✨"
   },
   24: {
     titulo: "Día 24 🎄",
-    imagen: "imagenespecial.jpg",
-    mensaje: "Es víspera de Navidad, el último día del calendario, lo bueno siempre tarda... Te amo 💝 "
+    video:"videodia24.mp4",
+    mensaje: "Feliz Navidad Mi Amor🎄❤️... <br>Aquí termina el calendario amor, espero te haya gustado, ya que es Navidad deseo que Dios te conceda todo lo que necesitas para ser feliz, que tengas un 2027 próspero de todo lo que tu corazón anhela y que cumplas lo que te propongas este próximo nuevo año, mi deseo es seguir siendo feliz contigo y hacerte feliz a ti. Te amo Muchísimo💝 "
   }
 };
 
