@@ -135,7 +135,7 @@ const contenidoDias = {
   24: {
     titulo: "Día 24 🎄",
     video:"videodia24.mp4",
-    mensaje: "Feliz Navidad Mi Amor🎄❤️... <br>Aquí termina el calendario amor, espero te haya gustado, ya que es Navidad deseo que Dios te conceda todo lo que necesitas para ser feliz, que tengas un 2027 próspero de todo lo que tu corazón anhela y que cumplas lo que te propongas este próximo nuevo año, mi deseo es seguir siendo feliz contigo y hacerte feliz a ti. Te amo Muchísimo💝 "
+    mensaje: "Feliz Navidad Mi Amor🎄✨... <br>Aquí termina el calendario amor, espero te haya gustado, ya que es Navidad deseo que Dios te conceda todo lo que necesitas para ser feliz, que tengas un 2027 próspero de todo lo que tu corazón anhela y que cumplas lo que te propongas este próximo nuevo año, mi deseo es seguir siendo feliz contigo y hacerte feliz a ti. <br><strong>Te amo Muchísimo❤️</strong> "
   }
 };
 
