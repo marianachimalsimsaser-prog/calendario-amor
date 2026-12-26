@@ -130,7 +130,7 @@ const contenidoDias = {
   23: {
     titulo: "Día 23 💗",
     imagen: "imagdia23.jpg",
-    mensaje: "No podía faltar una de mis fotos favoritas. Y ese día también es de mis favoritos, recuerdo que bailamos solos, y fue la primera vez que dormimos juntos❤️. Obvio que quería lanzarme a ti ese día y besarte... pero todo siempre llega a su momento, y llegó nuestro momento y estamos juntos✨"
+    mensaje: "No podía faltar una de mis fotos favoritas. <br>Y ese día también es de mis favoritos, recuerdo que bailamos solos, y fue la primera vez que dormimos juntos❤️. Obvio que quería lanzarme a ti ese día y besarte... pero todo siempre llega a su momento, y llegó nuestro momento y estamos juntos✨"
   },
   24: {
     titulo: "Día 24 🎄",
